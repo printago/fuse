@@ -7,7 +7,7 @@ It currently supports Bambu Lab printers of all firmware versions as long as the
 ## Quick Start
 
 ```bash
-docker run -d \
+docker run -d --rm \
   --name fuse \
   --network host \
   -v fuse-data:/app/data \
@@ -22,7 +22,7 @@ Then open `http://localhost:8888` in your browser to activate and configure Fuse
 |-----|-------------|
 | `latest` | Stable release, recommended for production |
 | `next` | Preview release with latest features, may be less stable |
-| `YYYYMMDD-xxxxxxx` | Dated builds with commit SHA for pinning specific versions |
+| `YYYY.MM.DD(.#)` | Dated builds for pinning specific versions |
 
 ## Ports
 
