@@ -2,8 +2,6 @@
 
 Fuse is the local bridge that connects your 3D printers to [Printago](https://printago.io). It runs on your local network, discovers printers, and enables remote management through the Printago platform.
 
-It currently supports Bambu Lab printers of all firmware versions as long as they are in LAN mode AND Developer mode (as long as Developer mode is available on that firmware version).
-
 ## Quick Start
 
 ```bash
